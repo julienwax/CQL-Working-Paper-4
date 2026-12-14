@@ -1,0 +1,30 @@
+# Library versions used to produce the saved notebook outputs (Python 3.12).
+# Install with: pip install -r requirements.txt
+#
+# The code in lib/ is not installed as a package: each notebook adds lib/ to
+# sys.path in its first code cell.
+#
+# The walk-forward network fits are sensitive to the CPU and BLAS backend, so
+# the same versions on other hardware can give slightly different R² values
+# (see notebooks/4_other_ideas/nn_carry_volatility.ipynb). Treat the last
+# decimal of any fitted R² as machine-specific.
+
+numpy==2.5.2
+pandas==2.2.3
+pyarrow==25.0.1
+scipy==1.18.0
+matplotlib==3.11.1
+# The fits ran on CPU. The plain PyPI build is the closest match for a CPU setup.
+torch==2.14.0
+statsmodels==0.15.0
+networkx==3.6.1
+plotly==7.1.0
+tqdm==4.70.0
+ipython==9.8.0
+
+# To run the notebooks and the tests
+ipykernel==7.3.0
+nbconvert==7.17.1
+nbformat==5.11.1
+jupyter_client==8.10.0
+pytest>=8
